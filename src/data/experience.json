@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "role": "Frontend Developer Intern",
+    "company": "Tech Company X",
+    "period": "Jun 2025 - Aug 2025",
+    "description": "Membantu mengembangkan antarmuka pengguna untuk aplikasi manajemen internal menggunakan React dan Tailwind CSS."
+  },
+  {
+    "id": 2,
+    "role": "Freelance Web Developer",
+    "company": "Self-employed",
+    "period": "2024 - Present",
+    "description": "Membangun landing page dan portofolio untuk klien lokal."
+  },
+  {
+    "id": 3,
+    "role": "Anggota Divisi IT",
+    "company": "Organisasi Siswa",
+    "period": "2023 - 2024",
+    "description": "Mengelola website organisasi dan mendesain poster acara."
+  }
+]

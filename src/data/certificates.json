@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "title": "Coding With Poetry",
+    "issuer": "Code.org",
+    "date": "2024",
+    "image": "/certificates/Coding With Poetry.jpg",
+    "verificationUrl": "#"
+  },
+  {
+    "id": 2,
+    "title": "Hello World Transformers One",
+    "issuer": "Code.org",
+    "date": "2024",
+    "image": "/certificates/Hello World Transformers One.jpg",
+    "verificationUrl": "#"
+  },
+  {
+    "id": 3,
+    "title": "Hour Of Code Minecraft",
+    "issuer": "Code.org",
+    "date": "2024",
+    "image": "/certificates/Hour Of Code Minecraft.jpg",
+    "verificationUrl": "#"
+  },
+  {
+    "id": 4,
+    "title": "Hour Of Code",
+    "issuer": "Code.org",
+    "date": "2024",
+    "image": "/certificates/Hour Of Code.jpg",
+    "verificationUrl": "#"
+  },
+  {
+    "id": 5,
+    "title": "The Hour Of Code",
+    "issuer": "Code.org",
+    "date": "2024",
+    "image": "/certificates/The Hour Of Code.jpg",
+    "verificationUrl": "#"
+  },
+  {
+    "id": 6,
+    "title": "E-Learning K3",
+    "issuer": "Kementerian Ketenagakerjaan",
+    "date": "2024",
+    "image": "/certificates/Sertifikat E-Learning K3 Bagas Dizwar Asfas.pdf",
+    "verificationUrl": "#"
+  },
+  {
+    "id": 7,
+    "title": "Pengenalan Hak Atas Kekayaan Intelektual (HAKI)",
+    "issuer": "Dicoding",
+    "date": "2024",
+    "image": "/certificates/Sertifikat_BAGAS DIZWAR ASFAS_Pengenalan Hak Atas Kekayaan Intelektual (HAKI) Dalam Perlindungan Karya dan Inovasi Digital.pdf",
+    "verificationUrl": "#"
+  },
+  {
+    "id": 8,
+    "title": "Sertifikat Course 123",
+    "issuer": "Dicoding",
+    "date": "2024",
+    "image": "/certificates/sertifikat_course_123_5144414_270226102332.pdf",
+    "verificationUrl": "#"
+  },
+  {
+    "id": 9,
+    "title": "Sertifikat Course 570",
+    "issuer": "Dicoding",
+    "date": "2024",
+    "image": "/certificates/sertifikat_course_570_5144414_250925145359.pdf",
+    "verificationUrl": "#"
+  },
+  {
+    "id": 10,
+    "title": "Sertifikat Course 653",
+    "issuer": "Dicoding",
+    "date": "2024",
+    "image": "/certificates/sertifikat_course_653_5144414_011025022926.pdf",
+    "verificationUrl": "#"
+  },
+  {
+    "id": 11,
+    "title": "Sertifikat Course 905",
+    "issuer": "Dicoding",
+    "date": "2024",
+    "image": "/certificates/sertifikat_course_905_5144414_260226093747.pdf",
+    "verificationUrl": "#"
+  }
+]

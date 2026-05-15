@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "title": "ZeroWaste Initiative",
+    "description": "Platform edukasi dan manajemen sampah berbasis web. Membantu pengguna melacak kontribusi pengurangan sampah harian mereka.",
+    "thumbnail": "/projects/preview_image/ZeroWaste.png",
+    "technologies": ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
+    "demoUrl": "https://bagasdizwar.github.io/zerowaste",
+    "repoUrl": "https://github.com/bagasdizwar",
+    "status": "Completed",
+    "category": "Web App"
+  },
+  {
+    "id": 2,
+    "title": "Sejarah Pahlawan Nusantara",
+    "description": "Website interaktif yang menceritakan kisah pahlawan Indonesia dengan desain yang modern dan mudah diakses.",
+    "thumbnail": "/projects/preview_image/sejarah.png",
+    "technologies": ["React", "Tailwind CSS", "Framer Motion"],
+    "demoUrl": "https://bagasdizwar.github.io/sejarah",
+    "repoUrl": "https://github.com/bagasdizwar",
+    "status": "Completed",
+    "category": "Landing Page"
+  },
+  {
+    "id": 3,
+    "title": "E-Commerce Hijau Nusantara",
+    "description": "Aplikasi e-commerce modern untuk menjual tanaman hias dengan target audiens Gen-Z.",
+    "thumbnail": "https://images.unsplash.com/photo-1416879598555-141687959855?q=80&w=800&auto=format&fit=crop",
+    "technologies": ["Next.js", "TypeScript", "Tailwind CSS"],
+    "demoUrl": "https://hijaunusantara.com",
+    "repoUrl": "https://github.com/bagasdizwar",
+    "status": "Ongoing",
+    "category": "Web App"
+  }
+]

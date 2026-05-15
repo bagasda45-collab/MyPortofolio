@@ -1,0 +1,10 @@
+[
+  { "name": "HTML", "icon": "SiHtml5", "color": "text-orange-500", "percentage": 75 },
+  { "name": "CSS", "icon": "SiCss3", "color": "text-blue-500", "percentage": 70 },
+  { "name": "JavaScript", "icon": "SiJavascript", "color": "text-yellow-400", "percentage": 60 },
+  { "name": "TypeScript", "icon": "SiTypescript", "color": "text-blue-600", "percentage": 40 },
+  { "name": "React", "icon": "SiReact", "color": "text-cyan-400", "percentage": 50 },
+  { "name": "Tailwind CSS", "icon": "SiTailwindcss", "color": "text-cyan-500", "percentage": 65 },
+  { "name": "Figma", "icon": "SiFigma", "color": "text-purple-500", "percentage": 50 },
+  { "name": "Git & GitHub", "icon": "SiGithub", "color": "text-gray-800 dark:text-gray-200", "percentage": 60 }
+]
